@@ -15,7 +15,13 @@ https://www.nexusmods.com/southparkthestickoftruth/mods/122
 
 📦 **Também dá para baixar pelo GitHub:** [Releases](https://github.com/jhowrob-cyber/south-park-dublado/releases) (launcher pronto + vozes)
 
-**Progresso:** 1.799 de 4.228 falas dubladas (42,6%) — 17 personagens.
+**Progresso:** 1.880 de 4.228 falas de história dubladas (44,5%) — 27 personagens.
+
+## Novidades da v8.4
+
+- **10 personagens novos** (81 falas): Garrison, Diretora Victoria, Sharon, Gerald, Prefeita, Linda, Stephen, Chef e os pais do novato
+- **459 falas aceleradas refeitas:** Stan, Kyle, Randy, Jimmy, Wendy, Craig, Clyde, Hankey e Liane
+- O launcher é o mesmo da v8.3; só as vozes mudaram
 
 ## Novidades da v8.3.1
 
@@ -129,6 +135,7 @@ SouthPark-Dublado\
 ## Créditos
 
 - **Projeto:** JhowRob & MIMO
+- **Ajuda de IA:** Claude (Anthropic) — tradução, geração e conferência das vozes
 - **Jogo e personagens:** Obsidian Entertainment, Ubisoft e South Park Studios
 - **Ferramentas usadas no mod:** VoiceStudio (clonagem de voz), wav2wem
   (pas2k), ww2ogg, encoder Vorbis aoTuV, faster-whisper (transcrição)
