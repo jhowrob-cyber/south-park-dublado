@@ -13,13 +13,27 @@ https://www.nexusmods.com/southparkthestickoftruth/mods/122
 > substitui** os dubladores de verdade: todo o respeito e agradecimento ao
 > elenco brasileiro de South Park.
 
-**Progresso:** 1.648 de 4.228 falas dubladas (39,0%) — 15 personagens.
+📦 **Também dá para baixar pelo GitHub:** [Releases](https://github.com/jhowrob-cyber/south-park-dublado/releases) (launcher pronto + vozes)
+
+**Progresso:** 1.799 de 4.228 falas dubladas (42,6%) — 17 personagens.
+
+## Novidades da v8.3.1
+
+- **Token** (24 falas) e **Mackey** (14 falas) dublados
+- **Cartman:** 114 falas que ainda estavam em inglês e 473 refeitas com uma amostra de voz melhor
+- **Butters, Annie, Scott e Tweek** refeitos: fim das falas aceleradas
+- Frases compridas foram encurtadas para caber no tempo da cena sem correr
+- O launcher é o mesmo da v8.3; só as vozes mudaram
+
+**Ainda em inglês:** falas de luta e reações na rua (ficam em subpastas que o launcher ainda
+não instala), parte dos personagens secundários e algumas falas curtas de cenas em grupo.
 
 ---
 
 ## O que é este repositório
 
-Só o **código do launcher** (`SouthParkDublado.exe`), em C# / WinForms:
+O **código do launcher** (`SouthParkDublado.exe`), em C# / WinForms, e o
+[**conversor de vozes**](conversor/) usado para criar os `.wem`. O launcher:
 
 - Detecta onde o jogo está instalado (registro da Steam → `libraryfolders.vdf`
   → `appmanifest_213670.acf`)
@@ -29,8 +43,9 @@ Só o **código do launcher** (`SouthParkDublado.exe`), em C# / WinForms:
 - Botão **JOGAR**, aba **DUBLAGEM** (instalar por personagem), **SOBRE** com os
   créditos — e um easter egg de voz 😉
 
-As vozes (`.wem`) **não** ficam neste repositório — elas são distribuídas na
-página do Nexus Mods, junto do launcher já compilado.
+As vozes (`.wem`) **não** ficam junto do código — elas são distribuídas na
+página do Nexus Mods e nas [Releases](https://github.com/jhowrob-cyber/south-park-dublado/releases),
+junto do launcher já compilado.
 
 ## Estrutura do projeto
 
@@ -41,6 +56,7 @@ página do Nexus Mods, junto do launcher já compilado.
 | `fundo.jpg` | Arte de fundo da janela |
 | `icone.ico` | Ícone do executável (chapéu de mago do Cartman) |
 | `cartman-bundao.wav` | Áudio do easter egg da aba SOBRE |
+| `conversor/` | Conversão de `.wav` para `.wem` e conferência das vozes |
 
 ---
 
@@ -122,3 +138,6 @@ SouthPark-Dublado\
 O código do launcher é [MIT](LICENSE) — use, modifique e compartilhe à
 vontade, mantendo o aviso de copyright. A licença cobre **só o código**; o
 jogo, os personagens e as vozes originais pertencem aos seus donos.
+
+Exceção: a pasta `conversor/wav2wem-modificado/` é derivada do
+[wav2wem](https://github.com/pas2k/wav2wem) e segue a **GPL-2.0**.
