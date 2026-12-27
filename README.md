@@ -15,7 +15,12 @@ https://www.nexusmods.com/southparkthestickoftruth/mods/122
 
 📦 **Também dá para baixar pelo GitHub:** [Releases](https://github.com/jhowrob-cyber/south-park-dublado/releases) (launcher pronto + vozes)
 
-**Progresso:** 1.880 de 4.228 falas de história dubladas (44,5%) — 27 personagens.
+**Progresso:** 1.916 de 4.228 falas de história dubladas (45,3%) — 27 personagens.
+
+## Novidades da v8.4.1
+
+- **Cena de abertura e cenas em casa:** mais 36 falas dos pais do novato em português
+- **61 falas que saíam na voz do Cartman por engano** agora estão na voz certa: Butters, Stan, Kyle, Jimmy e Clyde
 
 ## Novidades da v8.4
 
